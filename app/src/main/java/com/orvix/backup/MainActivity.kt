@@ -12,7 +12,7 @@ class MainActivity:Activity(){
  private val prefs by lazy{getSharedPreferences("orvix",0)}
  override fun onCreate(savedInstanceState:Bundle?){super.onCreate(savedInstanceState)
   val box=LinearLayout(this).apply{orientation=1;setPadding(24,32,24,24)}
-  val title=TextView(this).apply{text="OrviX Backup";textSize=24}
+  val title=TextView(this).apply{text="OrviX Backup";textSize=24f}
   val code=EditText(this).apply{hint="Activation code"}
   val activate=Button(this).apply{text="Activate"}
   val status=TextView(this).apply{text="Backup status: OFF"}
